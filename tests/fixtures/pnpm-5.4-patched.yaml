@@ -1,0 +1,38 @@
+lockfileVersion: 5.4
+
+overrides:
+  is-number: 7.0.0
+  is-odd>is-number: 6.0.0
+
+patchedDependencies:
+  is-odd@3.0.1:
+    hash: dtb2vaaeqfwjmkpvwoohmpty3m
+    path: patches/is-odd@3.0.1.patch
+
+specifiers:
+  is-odd: 3.0.1
+  left-pad: ^1.3.0
+
+dependencies:
+  is-odd: 3.0.1_dtb2vaaeqfwjmkpvwoohmpty3m
+  left-pad: 1.3.0
+
+packages:
+
+  /is-number/6.0.0:
+    resolution: {integrity: sha512-Wu1VHeILBK8KAWJUAiSZQX94GmOE45Rg6/538fKwiloUu21KncEkYGPqob2oSZ5mUT73vLGrHQjKw3KMPwfDzg==}
+    engines: {node: '>=0.10.0'}
+    dev: false
+
+  /is-odd/3.0.1_dtb2vaaeqfwjmkpvwoohmpty3m:
+    resolution: {integrity: sha512-CQpnWPrDwmP1+SMHXZhtLtJv90yiyVfluGsX5iNCVkrhQtU3TQHsUWPG9wkdk9Lgd5yNpAg9jQEo90CBaXgWMA==}
+    engines: {node: '>=4'}
+    dependencies:
+      is-number: 6.0.0
+    dev: false
+    patched: true
+
+  /left-pad/1.3.0:
+    resolution: {integrity: sha512-XI5MPzVNApjAyhQzphX8BkmKsKUxD4LdyK24iZeQGinBN9yTQT3bFlCBy/aVx2HrNcqQGsdot8ghrjyrvMCoEA==}
+    deprecated: use String.prototype.padStart()
+    dev: false

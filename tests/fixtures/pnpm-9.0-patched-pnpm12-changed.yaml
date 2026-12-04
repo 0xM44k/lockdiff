@@ -1,0 +1,47 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+overrides:
+  is-number: npm:is-buffer@2.0.5
+  left-pad: 1.2.0
+
+patchedDependencies:
+  is-odd@3.0.1: 5813b085325f1127e5768d12c630b51a6ca0e34f27c99e38697a0be21b99e267
+
+importers:
+
+  .:
+    dependencies:
+      is-odd:
+        specifier: 3.0.1
+        version: 3.0.1(patch_hash=5813b085325f1127e5768d12c630b51a6ca0e34f27c99e38697a0be21b99e267)
+      left-pad:
+        specifier: 1.2.0
+        version: 1.2.0
+
+packages:
+
+  is-buffer@2.0.5:
+    resolution: {integrity: sha512-i2R6zNFDwgEHJyQUtJEk0XFi1i0dPFn/oqjK3/vPCcDeJvW5NQ83V8QbicfF1SupOaB0h8ntgBC2YiE7dfyctQ==}
+    engines: {node: '>=4'}
+
+  is-odd@3.0.1:
+    resolution: {integrity: sha512-CQpnWPrDwmP1+SMHXZhtLtJv90yiyVfluGsX5iNCVkrhQtU3TQHsUWPG9wkdk9Lgd5yNpAg9jQEo90CBaXgWMA==}
+    engines: {node: '>=4'}
+
+  left-pad@1.2.0:
+    resolution: {integrity: sha512-OQadpCyFCT/VLniZQgym8d3/ofIJtuZyw2ibsVeIUOexKgW/osn8+mMFJbwGMPeDC4GnLzD8q115WPCDx4YRWg==}
+    deprecated: use String.prototype.padStart()
+
+snapshots:
+
+  is-buffer@2.0.5: {}
+
+  is-odd@3.0.1(patch_hash=5813b085325f1127e5768d12c630b51a6ca0e34f27c99e38697a0be21b99e267):
+    dependencies:
+      is-number: is-buffer@2.0.5
+
+  left-pad@1.2.0: {}

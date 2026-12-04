@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lockdiff"
+version = "0.7.0"
+description = "Review npm, Yarn and pnpm lockfile changes for tamper signals, offline by default."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+lockdiff = "lockdiff.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
